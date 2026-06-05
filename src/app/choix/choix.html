@@ -1,0 +1,18 @@
+<div>
+  <h3>Choix {{id}}</h3>
+</div>
+<button [disabled]="true">disabled</button>
+<ul>
+  @for(emp of employees; track  emp.id)
+  {
+
+    <li>{{emp.name}} @if(id==emp.id){
+    <span class="alert alert-sm alert-success"> id choisi!</span>
+    }   </li>
+
+  }
+  @empty
+  {
+    <li>no employee</li>
+  }
+</ul>

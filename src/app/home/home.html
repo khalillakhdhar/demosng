@@ -1,0 +1,17 @@
+<div >
+  <h1>Home</h1>
+  <p>Count: {{count()}}</p>
+  <br>
+  <p>Double {{doubleCount()}}</p>
+  <button (click)="increment()">Increment</button>
+  <button (click)="decrement()">Decrement</button>
+  <button (click)="reset()">Reset</button>
+</div>
+<a routerLink="/form">voir la page form</a><br>
+<!--a href="form">forms2</a mauvaise pratique-->
+<ul>
+  <li><a routerLink="/choix/1">  choix 1</a></li>
+  <li><a routerLink="/choix/2">choix 2</a></li>
+  <li><a routerLink="/choix/3">choix 3</a></li>
+
+</ul>
